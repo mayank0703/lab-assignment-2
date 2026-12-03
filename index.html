@@ -1,0 +1,212 @@
+<!--
+  Section: B.Tech CSE (AI/ML) - Section F (1st Year, Semester 1)
+  Project Name: Web Dev I Lab Assignment 2 - Personal Portfolio Website (CSS Core)
+  Page Name: index.html
+  Student Name: Mayank Bodwal
+  Roll Number: 2601730239
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayank Bodwal | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <h1 class="site-title">My Portfolio</h1>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- About Section -->
+    <section id="about" class="content-section">
+      <h2>About Me</h2>
+      <div class="profile-wrapper">
+        <img
+          src="images/profile.png"
+          alt="Profile avatar of Mayank Bodwal"
+          class="profile-img"
+        >
+        <span class="role-badge">B.Tech CSE (AI/ML) &bull; Sem 1</span>
+      </div>
+      <p class="about-text">
+        Hello! My name is <strong>Mayank Bodwal</strong> (Roll No. 2601730239), a first-year
+        B.Tech CSE (AI/ML) student at K.R. Mangalam University. I am passionate about web
+        development, Python programming, and Linux shell scripting, and I enjoy building clean,
+        functional projects on the web.
+      </p>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Skills Section -->
+    <section id="skills" class="content-section">
+      <h2>My Skills</h2>
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>CSS3</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Learning</td>
+          </tr>
+          <tr>
+            <td>Python</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>Linux &amp; Bash Shell</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>Git &amp; GitHub</td>
+            <td>Intermediate</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Projects Section -->
+    <section id="projects" class="content-section">
+      <h2>My Projects</h2>
+
+      <article class="project-card">
+        <h3>Developer Portfolio</h3>
+        <p>
+          A minimalist personal portfolio showcasing my skills, coursework, and developer links.
+        </p>
+        <a
+          href="https://mayank0703.github.io/DeveloperPortfolio"
+          class="project-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Visit Live Portfolio &rarr;</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Web Dev Capstone (Lab 5)</h3>
+        <p>
+          A comprehensive web development capstone built with semantic HTML and custom CSS layouts.
+        </p>
+        <a
+          href="https://github.com/mayank0703/Web-dev-capstone-Mayank-lab5"
+          class="project-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >View Source on GitHub &rarr;</a>
+      </article>
+
+      <article class="project-card">
+        <h3>Linux Shell &amp; Python Scripts</h3>
+        <p>
+          Command-line automation utilities in Bash and Python exercises hosted on my GitHub profile.
+        </p>
+        <a
+          href="https://github.com/mayank0703"
+          class="project-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Browse GitHub Profile &rarr;</a>
+      </article>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Contact Section -->
+    <section id="contact" class="content-section">
+      <h2>Contact Me</h2>
+      <form
+        class="contact-form"
+        action="mailto:mayankbodwal03@gmail.com"
+        method="post"
+        enctype="text/plain"
+      >
+        <table class="form-table">
+          <tbody>
+            <tr>
+              <td class="label-cell"><label for="name">Name:</label></td>
+              <td class="input-cell">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                >
+              </td>
+            </tr>
+            <tr>
+              <td class="label-cell"><label for="email">Email:</label></td>
+              <td class="input-cell">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  required
+                >
+              </td>
+            </tr>
+            <tr>
+              <td class="label-cell"><label for="message">Message:</label></td>
+              <td class="input-cell">
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="3"
+                  placeholder="Write your message"
+                  required
+                ></textarea>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2" class="submit-cell">
+                <button type="submit" class="btn-submit">Send</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Mayank Bodwal. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="mailto:mayankbodwal03@gmail.com">mayankbodwal03@gmail.com</a> &bull;
+      <a href="https://github.com/mayank0703" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
+      <a href="https://www.linkedin.com/in/mayank-bodwal-b0767a400" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </footer>
+
+  <!-- Fixed Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">&uarr; Back to Top</a>
+</body>
+</html>
